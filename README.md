@@ -85,7 +85,7 @@ Verify the development environment:
 - [x] Development environment configuration
 - [x] PyTorch and CUDA installation
 - [x] GPU detection and environment verification
-- [ ] GPU computation test
+- [x] GPU computation test
 - [ ] Tensor fundamentals
 - [ ] Neural network fundamentals
 - [ ] Dataset creation
